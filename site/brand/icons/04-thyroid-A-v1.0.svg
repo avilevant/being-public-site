@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" fill="none" aria-label="בלוטת התריס A">
+  <g transform="translate(18 11) scale(0.79)" stroke="#49392F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M48 32 C34 14, 20 14, 20 32 C20 52, 32 66, 48 64" />
+    <path d="M72 32 C86 14, 100 14, 100 32 C100 52, 88 66, 72 64" />
+    <path d="M48 32 C48 44, 50 54, 58 58" />
+    <path d="M72 32 C72 44, 70 54, 62 58" />
+    <path d="M58 58 C56 48, 56 40, 60 34 C64 40, 64 48, 62 58" />
+    <path d="M60 34 C56 30, 54 22, 56 18 C60 22, 60 28, 60 34" /></g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" fill="none" aria-label="בלוטת התריס B #FFF9F4">
+  <defs><clipPath id="clip"><path d="M28 12 C42 4, 80 4, 96 18 C108 30, 111 54, 103 72 C94 91, 70 99, 44 94 C24 90, 14 70, 14 50 C14 35, 18 19, 28 12 Z" /></clipPath></defs>
+  <path d="M28 12 C42 4, 80 4, 96 18 C108 30, 111 54, 103 72 C94 91, 70 99, 44 94 C24 90, 14 70, 14 50 C14 35, 18 19, 28 12 Z" fill="#E39281" />
+  <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIj4KICA8ZGVmcz4KICAgIDxyYWRpYWxHcmFkaWVudCBpZD0icG0iIGN4PSIzNSUiIGN5PSIzMCUiIHI9Ijg1JSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNGM0Q2QzYiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iNTUlIiBzdG9wLWNvbG9yPSIjRUJDNkIzIiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNERkIxOUIiIC8+CiAgICA8L3JhZGlhbEdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCIgZmlsbD0idXJsKCNwbSkiIC8+Cjwvc3ZnPgo=" x="0" y="0" width="120" height="100" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip)" opacity="0.09" />
+  <g transform="translate(17.6 20.4) scale(0.74)" stroke="#FFF9F4" stroke-width="2.24" stroke-linecap="round" stroke-linejoin="round"><path d="M48 32 C34 14, 20 14, 20 32 C20 52, 32 66, 48 64" />
+    <path d="M72 32 C86 14, 100 14, 100 32 C100 52, 88 66, 72 64" />
+    <path d="M48 32 C48 44, 50 54, 58 58" />
+    <path d="M72 32 C72 44, 70 54, 62 58" />
+    <path d="M58 58 C56 48, 56 40, 60 34 C64 40, 64 48, 62 58" />
+    <path d="M60 34 C56 30, 54 22, 56 18 C60 22, 60 28, 60 34" /></g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" fill="none" aria-label="ילדים B #FFF9F4">
+  <defs><clipPath id="clip"><path d="M14 36 C18 18, 38 8, 60 10 C80 12, 102 16, 106 36 C110 56, 96 76, 78 82 C54 90, 28 84, 18 70 C10 60, 10 46, 14 36 Z" /></clipPath></defs>
+  <path d="M14 36 C18 18, 38 8, 60 10 C80 12, 102 16, 106 36 C110 56, 96 76, 78 82 C54 90, 28 84, 18 70 C10 60, 10 46, 14 36 Z" fill="#EBC6B3" />
+  <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIj4KICA8ZGVmcz4KICAgIDxyYWRpYWxHcmFkaWVudCBpZD0icG0iIGN4PSIzNSUiIGN5PSIzMCUiIHI9Ijg1JSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNGM0Q2QzYiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iNTUlIiBzdG9wLWNvbG9yPSIjRUJDNkIzIiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNERkIxOUIiIC8+CiAgICA8L3JhZGlhbEdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCIgZmlsbD0idXJsKCNwbSkiIC8+Cjwvc3ZnPgo=" x="0" y="0" width="120" height="100" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip)" opacity="0.08" />
+  <g transform="translate(20.35 21.0) scale(0.65)" stroke="#FFF9F4" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round"><path d="M58 74 C58 56, 62 42, 72 28 C84 12, 98 8, 110 6 C108 18, 104 32, 96 42 C88 52, 78 60, 64 64" />
+    <path d="M56 68 C42 64, 32 56, 24 44 C16 34, 12 24, 12 14 C26 18, 38 26, 46 36 C54 46, 56 56, 56 68" />
+    <path d="M58 74 C58 58, 60 44, 66 32" />
+    <path d="M56 68 C50 56, 42 48, 32 40" /></g>
+</svg>
